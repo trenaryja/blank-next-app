@@ -22,7 +22,7 @@
 	},
 	"devDependencies": {
 		"@tailwindcss/postcss": "^4.3.3",
-		"@trenaryja/config": "^0.2.0",
+		"@trenaryja/config": "^0.5.0",
 		"@types/react": "^19.3.0",
 		"daisyui": "^5.7.50",
 		"tailwindcss": "^4.3.3"
